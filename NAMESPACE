@@ -15,5 +15,7 @@ export(get_hour)
 export(lunar_phase_polygon)
 export(stat_hourglass)
 export(uses_dst)
-importFrom(rlang,"%||%")
-importFrom(rlang,.data)
+importFrom(rlang,
+  "%||%",
+  .data
+)

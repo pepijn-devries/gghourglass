@@ -1,8 +1,8 @@
 ---
-title: "In the zone"
+title: "In the Zone"
 output: rmarkdown::html_vignette
 vignette: >
-  %\VignetteIndexEntry{In the zone}
+  %\VignetteIndexEntry{In the Zone}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
 ---

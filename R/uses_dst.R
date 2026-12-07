@@ -1,4 +1,4 @@
-#' Test if datetime object potentially uses daylight saving time
+#' Test if 'datetime' Object Potentially Uses Daylight Saving Time
 #' 
 #' Function to check if a datetime object potentially uses daylight
 #' saving time. It is not the same as [`lubridate::dst()`], which will
@@ -10,6 +10,7 @@
 #' uses_dst(as.POSIXct("2020-03-29 02:00:00 CET", tz = "CET"))
 #' uses_dst(as.POSIXct("2020-03-29 02:00:00 UTC", tz = "UTC"))
 #' @author Pepijn de Vries
+#' @family datetime-helpers
 #' @export
 uses_dst <- function(x) {
   timezone <- lubridate::tz(x)

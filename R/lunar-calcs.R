@@ -1,4 +1,4 @@
-#' Get the shape of the illuminated part of the moon
+#' Get the Shape of the Illuminated Part of the Moon
 #' 
 #' Function that calculates coordinates of a polygon representing the shape of the
 #' illuminated fraction of the moon, as observed from Earth. The shape has a radius
@@ -20,6 +20,7 @@
 #'      xlab = "x coord", ylab = "y coord")
 #' polygon(disc_illum$x, disc_illum$y, col = "white")
 #' @author Pepijn de Vries
+#' @family datetime-helpers
 #' @export
 lunar_phase_polygon <- function(date, longitude, latitude, n = 100) {
   moon_illum <- suncalc::getMoonIllumination(date = date)
@@ -233,6 +234,7 @@ AnnotateLunarphase <-
 #'   geom_point() +
 #'   annotate_lunarphase(date = "2020-01-01", placement = c(0.1, 0.9))
 #' @author Pepijn de Vries
+#' @family annotations
 #' @export
 annotate_lunarphase <- function(
     date = NULL, longitude = NULL, latitude = NULL, breaks = ggplot2::waiver(),

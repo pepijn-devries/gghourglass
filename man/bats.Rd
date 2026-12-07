@@ -3,7 +3,7 @@
 \docType{data}
 \name{bats}
 \alias{bats}
-\title{Observations from a bat detector}
+\title{Observations from a Bat Detector}
 \format{
 A \code{data.frame} with 1,037 rows and 2 columns:
 \itemize{

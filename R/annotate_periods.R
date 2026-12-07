@@ -48,7 +48,7 @@ GeomPeriodstates <-
     required_aes = c("x", "y", "xend", "yend")
   )
 
-#' Annotate a period in an hourglass plot
+#' Annotate a Period in an 'hourglass' Plot
 #' 
 #' Adds rectangles to a `geom_hourglass()` plot layer. It can be used to
 #' mark specific periods. The example shows how this annotation can be
@@ -90,6 +90,7 @@ GeomPeriodstates <-
 #'  ## plot observations
 #'   geom_hourglass(hour_center = -6)
 #' @author Pepijn de Vries
+#' @family annotations
 #' @export
 annotate_periodstates <- function(mapping, data, hour_center = 0, ...) {
   ggplot2::layer(

@@ -1,4 +1,36 @@
 url: https://pepijn-devries.github.io/gghourglass/
 template:
   bootstrap: 5
+reference:
+  - title: Core Hourglass Layers
+    desc: >
+      Primary ggplot2 layers and coordinate systems for splitting continuous 
+      datetimes into date and time-of-day axes.
+    contents:
+      - has_concept("hourglass-layers")
 
+  - title: Plot Annotations
+    desc: >
+      Add solar cycles, lunar phases, and active monitoring windows to your 
+      hourglass plots.
+    contents:
+      - has_concept("annotations")
+
+  - title: Datetime & Geometry Helpers
+    desc: >
+      Utility functions for extracting date/time components, checking daylight 
+      saving time, and generating lunar polygons.
+    contents:
+      - has_concept("datetime-helpers")
+
+  - title: Datasets & Package Info
+    contents:
+      - bats
+      - gghourglass-package
+authors:
+  Pepijn de Vries:
+    href: https://github.com/pepijn-devries/
+    html: '<img src="https://avatars.githubusercontent.com/u/13707449" class="d-inline-block align-middle me-2" style="width: 62px; height: 62px; border-radius: 50%" alt="Pepijn de Vries"/> Pepijn de Vries'
+  Sander Lagerveld:
+    href: https://www.linkedin.com/in/sander-lagerveld/
+    html: '<img src="https://media.licdn.com/dms/image/v2/D4E03AQHnX7RmT3C23g/profile-displayphoto-shrink_100_100/profile-displayphoto-shrink_100_100/0/1689507275200?e=1798070400&v=beta&t=aBoZ3L5-pv3fO6QrcYFee9IUJGYxkG29Xgekooeey6A" class="d-inline-block align-middle me-2" style="width: 62px; height: 62px; border-radius: 50%" alt="Sander Lagerveld"/> Sander Lagerveld'

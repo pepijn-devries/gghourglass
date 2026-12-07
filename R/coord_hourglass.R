@@ -47,7 +47,7 @@ CoordHourglass <-
     extra_params = c("date_labels", "geom")
   )
 
-#' Hourglass coordinates for a ggplot
+#' Hourglass Coordinates for a ggplot
 #' 
 #' A Cartesian coordinate system that adds sensible
 #' guides to axes in a `geom_hourglass()` layer. It is added automatically
@@ -67,6 +67,7 @@ CoordHourglass <-
 #' @author Pepijn de Vries
 #' @examples
 #' coord_hourglass()
+#' @family hourglass-layers
 #' @export
 coord_hourglass <-
   function(xlim = NULL, ylim = NULL, expand = TRUE, default = FALSE, 
