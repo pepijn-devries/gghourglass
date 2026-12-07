@@ -1,8 +1,8 @@
 ---
-title: "From dusk till dawn"
+title: "From Dusk Till Dawn"
 output: rmarkdown::html_vignette
 vignette: >
-  %\VignetteIndexEntry{From dusk till dawn}
+  %\VignetteIndexEntry{From Dusk Till Dawn}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
 ---

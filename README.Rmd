@@ -49,7 +49,14 @@ install.packages("gghourglass", repos = c('https://pepijn-devries.r-universe.dev
 
 ## Example
 
-```{r example, fig.width=7, fig.height=3, eval=TRUE, warning=FALSE, message=FALSE}
+```{r example}
+#| label: example
+#| fig.width: 7
+#| fig.height: 3
+#| fig.alt: "Example plot with bat observations"
+#| eval: true
+#| warning: false
+#| message: false
 ## load required namespaces
 library(ggplot2)
 library(lubridate)

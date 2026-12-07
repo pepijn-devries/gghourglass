@@ -1,4 +1,4 @@
-#' Functions to split datetime into date and time of day
+#' Functions to Split 'datetime' into Date and Time of Day
 #' 
 #' Split a datetime object in a date component (`get_date()`) and
 #' time of day (`get_hour()`) component, centred around a specific
@@ -26,6 +26,7 @@
 #' ## This will too
 #' get_date(my_datetime, -12) + get_hour(my_datetime, -12)
 #' @rdname get_hour
+#' @family datetime-helpers
 #' @export
 get_hour <- function(x, hour_center = 0, ...) {
   (x - lubridate::floor_date(

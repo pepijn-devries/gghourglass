@@ -1,7 +1,9 @@
-gghourglass v0.0.3.0001
+gghourglass v0.0.4
 -------------
 
  * Some overall housekeeping
+ * Structuring documentation
+ * Fix for [issue 24](https://github.com/pepijn-devries/gghourglass/issues/24)
 
 gghourglass v0.0.3
 -------------

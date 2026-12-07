@@ -2,7 +2,7 @@
 % Please edit documentation in R/lunar-calcs.R
 \name{lunar_phase_polygon}
 \alias{lunar_phase_polygon}
-\title{Get the shape of the illuminated part of the moon}
+\title{Get the Shape of the Illuminated Part of the Moon}
 \usage{
 lunar_phase_polygon(date, longitude, latitude, n = 100)
 }
@@ -34,6 +34,12 @@ plot(NA, NA, xlim = c(-1,1), ylim = c(-1, 1), asp = 1,
      xlab = "x coord", ylab = "y coord")
 polygon(disc_illum$x, disc_illum$y, col = "white")
 }
+\seealso{
+Other datetime-helpers:
+\code{\link[=get_hour]{get_hour()}},
+\code{\link[=uses_dst]{uses_dst()}}
+}
 \author{
 Pepijn de Vries
 }
+\concept{datetime-helpers}

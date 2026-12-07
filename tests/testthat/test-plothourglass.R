@@ -1,7 +1,3 @@
-library(ggplot2, warn.conflicts = FALSE)
-library(dplyr, warn.conflicts = FALSE)
-library(lubridate, warn.conflicts = FALSE)
-
 test_that("Hourglass plot looks OK", {
   vdiffr::expect_doppelganger("basic hourglass", {
     Sys.setlocale("LC_ALL", "English.utf8")
@@ -13,11 +9,12 @@ test_that("Hourglass plot looks OK", {
     lon <- attr(bats, "monitoring")$longitude[1]
     lat <- attr(bats, "monitoring")$latitude[1]
     
-    ggplot(bats_sub, aes(x = RECDATETIME, col = SPECDESCSCI)) +
+    ggplot2::ggplot(
+      bats_sub, ggplot2::aes(x = RECDATETIME, col = SPECDESCSCI)) +
       annotate_daylight(lon, lat, c("sunset", "sunrise")) +
       annotate_daylight(lon, lat, c("dusk", "dawn")) +
       geom_hourglass() +
-      labs(x = "Date", y = "Time of day", col = "Species")
+      ggplot2::labs(x = "Date", y = "Time of day", col = "Species")
   })
 })
 
@@ -31,20 +28,22 @@ test_that("Period annotation looks OK", {
     
     monitoring_periods <-
       attr(bats, "monitoring") |>
-      mutate(time_on  = as_datetime(time_on),
-             time_off = as_datetime(time_off))
+      dplyr::mutate(time_on  = lubridate::as_datetime(time_on),
+                    time_off = lubridate::as_datetime(time_off))
     
-    ggplot(bats, aes(x = RECDATETIME, col = SPECDESCSCI)) +
+    ggplot2::ggplot(bats, ggplot2::aes(x = RECDATETIME, col = SPECDESCSCI)) +
       
       ## Set background to transparent red to contrast with
       ## monitoring periods
-      theme(panel.background = element_rect(fill = "#FF000044")) +
+      ggplot2::theme(panel.background =
+                       ggplot2::element_rect(fill = "#FF000044")) +
       
       ## Annotate periods in which the detector was active with
       ## white rectangles
       annotate_periodstates(
-        aes(x    = start,   xend = end,
-            y    = time_on, yend = time_off),
+        ggplot2::aes(
+          x    = start,   xend = end,
+          y    = time_on, yend = time_off),
         monitoring_periods,
         fill = "white") +
       

@@ -2,7 +2,7 @@
 % Please edit documentation in R/uses_dst.R
 \name{uses_dst}
 \alias{uses_dst}
-\title{Test if datetime object potentially uses daylight saving time}
+\title{Test if 'datetime' Object Potentially Uses Daylight Saving Time}
 \usage{
 uses_dst(x)
 }
@@ -22,6 +22,12 @@ determine if daylight saving time is set for the requested date.
 uses_dst(as.POSIXct("2020-03-29 02:00:00 CET", tz = "CET"))
 uses_dst(as.POSIXct("2020-03-29 02:00:00 UTC", tz = "UTC"))
 }
+\seealso{
+Other datetime-helpers:
+\code{\link[=get_hour]{get_hour()}},
+\code{\link[=lunar_phase_polygon]{lunar_phase_polygon()}}
+}
 \author{
 Pepijn de Vries
 }
+\concept{datetime-helpers}

@@ -8,7 +8,7 @@ GeomHourglass <-
     extra_params = c("na.rm", "hour_center")
   )
 
-#' Add an 'hourglass' layer to a ggplot
+#' Add an 'hourglass' Layer to a ggplot
 #' 
 #' `geom_hourglass()` takes a continuous datetime object, splits in in discrete dates and
 #' time of day with `stat_hourglass()`. This geometry is a wrapper
@@ -37,6 +37,7 @@ GeomHourglass <-
 #'   geom_hourglass() +
 #'   facet_wrap(~YEAR, scales = "free_x")
 #' 
+#' @family hourglass-layers
 #' @export
 geom_hourglass <-
   function(mapping     = NULL, data = NULL,

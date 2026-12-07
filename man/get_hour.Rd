@@ -3,7 +3,7 @@
 \name{get_hour}
 \alias{get_hour}
 \alias{get_date}
-\title{Functions to split datetime into date and time of day}
+\title{Functions to Split 'datetime' into Date and Time of Day}
 \usage{
 get_hour(x, hour_center = 0, ...)
 
@@ -42,6 +42,12 @@ get_date(my_datetime) + get_hour(my_datetime)
 ## This will too
 get_date(my_datetime, -12) + get_hour(my_datetime, -12)
 }
+\seealso{
+Other datetime-helpers:
+\code{\link[=lunar_phase_polygon]{lunar_phase_polygon()}},
+\code{\link[=uses_dst]{uses_dst()}}
+}
 \author{
 Pepijn de Vries
 }
+\concept{datetime-helpers}

@@ -2,7 +2,7 @@
 % Please edit documentation in R/annotate_periods.R
 \name{annotate_periodstates}
 \alias{annotate_periodstates}
-\title{Annotate a period in an hourglass plot}
+\title{Annotate a Period in an 'hourglass' Plot}
 \usage{
 annotate_periodstates(mapping, data, hour_center = 0, ...)
 }
@@ -55,6 +55,12 @@ ggplot(bats, aes(x = RECDATETIME, col = SPECDESCSCI)) +
  ## plot observations
   geom_hourglass(hour_center = -6)
 }
+\seealso{
+Other annotations:
+\code{\link{AnnotateDaylight}},
+\code{\link{AnnotateLunarphase}}
+}
 \author{
 Pepijn de Vries
 }
+\concept{annotations}

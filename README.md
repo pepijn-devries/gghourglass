@@ -76,7 +76,7 @@ ggplot(bats_sub, aes(x = RECDATETIME, col = SPECDESCSCI)) +
   labs(x = "Date", y = "Time of day", col = "Species")
 ```
 
-![](man/figures/README-example-1.svg)<!-- -->
+<img src="man/figures/README-example-1.svg" alt="Example plot with bat observations"  />
 
 ## Code of Conduct
 

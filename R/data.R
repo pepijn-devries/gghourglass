@@ -1,4 +1,4 @@
-#' Observations from a bat detector
+#' Observations from a Bat Detector
 #' 
 #' A dataset containing detections of audio call sequences from
 #' bats. It is a small subset of the data published by Lagerveld et al. (2023)

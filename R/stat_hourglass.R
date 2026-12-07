@@ -79,7 +79,9 @@ StatHourglass <-
               datetime <- trans$inverse(.)
               get_date(datetime, hour_center) |>
                 trans$transform()
-            })
+            }),
+          x = as.numeric(.data$x),
+          y = as.numeric(.data$y)
         )
       if (all(sprintf(c("%s", "%send"), orientation) %in% names(data)) &&
           any(data[[orientation]] > data[[sprintf("%send", orientation)]])) {
@@ -94,7 +96,7 @@ StatHourglass <-
     extra_params = c("na.rm", "hour_center")
   )
 
-#' A ggplot2 `stat` function to wrangle data for `geom_hourglass`.
+#' A 'ggplot2' `stat` Function to Wrangle Data for `geom_hourglass`.
 #' 
 #' Splits mapped `x` or `y` aesthetic from a continuous datetime into
 #' discrete date values on the mapped axis. The hour of day is mapped to
@@ -122,6 +124,7 @@ StatHourglass <-
 #' @author Pepijn de Vries
 #' @examples
 #' stat_hourglass()
+#' @family hourglass-layers
 #' @export
 stat_hourglass <- function(mapping = NULL, data = NULL, geom = "hourglass",
                            position = "identity", show.legend = NA,

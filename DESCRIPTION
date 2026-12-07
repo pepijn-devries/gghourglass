@@ -1,6 +1,6 @@
 Package: gghourglass
 Title: Plot Records per Time of Day
-Version: 0.0.3.0001
+Version: 0.0.4
 Authors@R: c(person("Pepijn", "de Vries", role = c("aut", "cre"),
     email = "pepijn.devries@outlook.com",
     comment = c(ORCID = "0000-0002-7961-6646")),
@@ -35,9 +35,9 @@ Suggests:
 License: GPL (>= 3)
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.2
 LazyData: true
 VignetteBuilder: knitr
 Config/testthat/edition: 3
 URL: https://pepijn-devries.github.io/gghourglass/, https://github.com/pepijn-devries/gghourglass
 BugReports: https://github.com/pepijn-devries/gghourglass/issues
+Config/roxygen2/version: 8.1.0

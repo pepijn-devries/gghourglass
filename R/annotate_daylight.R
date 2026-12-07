@@ -125,7 +125,7 @@ AnnotateDaylight <-
     extra_params = c("longitude", "latitude", "sun_prop")
   )
 
-#' Annotate ggplot with a band indicating solar events
+#' Annotate ggplot With a Band Indicating Solar Events
 #' 
 #' Annotate a ggplot (currently only plots using [coord_hourglass()]
 #' is supported) with a coloured band indicating solar events, such
@@ -151,6 +151,7 @@ AnnotateDaylight <-
 #'   annotate_daylight(monitoring$longitude[1], monitoring$latitude[1], c("sunset", "sunrise")) +
 #'   annotate_daylight(monitoring$longitude[1], monitoring$latitude[1], c("dusk", "dawn")) +
 #'   geom_hourglass()
+#' @family annotations
 #' @export
 annotate_daylight <-
   function(longitude = 0, latitude = 60, sun_prop = c("sunrise", "sunset"), ...) {
